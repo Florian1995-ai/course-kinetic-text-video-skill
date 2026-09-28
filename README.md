@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives in the folder [`course-kinetic-text-video-skill`](https://github.com/florianrolke/community-resources/tree/main/course-kinetic-text-video-skill) of [florianrolke/community-resources](https://github.com/florianrolke/community-resources), together with all of Florian Rolke's community resources. This copy is archived (read-only) and stays online so existing links keep working. New fixes and updates happen in community-resources.
+
 # Course Kinetic Text Video Skill
 
 Remotion + Agent Zero/Codex skill for turning long-form talking-head videos into course-style edits with kinetic text, champagne/gold highlighter bars, circled emphasis words, face punch-ins, slower push-ins, flash transitions, and SFX cues.
